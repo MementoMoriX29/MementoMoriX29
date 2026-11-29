@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/j%C3%B3natan-arauz-b13136262/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:jonatan.arauz.jarquin@est.una.ac.cr"><img src="https://img.shields.io/badge/Email-0E6B4E?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
-  <img src="https://komarev.com/ghpvc/?username=MementoMoriX29&style=for-the-badge&color=12855F&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
 <img src="assets/title-about.svg" width="100%" alt="About me">
