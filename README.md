@@ -20,8 +20,8 @@
 <img src="assets/title-projects.svg" width="100%" alt="Featured projects">
 
 <p align="center">
-  <a href="https://github.com/MementoMoriX29/cletaeats"><img src="assets/card-cletaeats.svg" width="49%" alt="CletaEats — food delivery platform"></a>
-  <a href="https://github.com/MementoMoriX29/vision-rover-challenge"><img src="assets/card-vision-rover.svg" width="49%" alt="Vision Rover Challenge — two autonomous ESP32 rovers"></a>
+  <a href="https://github.com/MementoMoriX29/cletaeats"><img src="assets/card-cletaeats-v2.svg" width="49%" alt="CletaEats — food delivery platform"></a>
+  <a href="https://github.com/MementoMoriX29/vision-rover-challenge"><img src="assets/card-vision-rover-v2.svg" width="49%" alt="Vision Rover Challenge — two autonomous ESP32 rovers"></a>
 </p>
 
 <p align="center">
