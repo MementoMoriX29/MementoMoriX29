@@ -21,7 +21,17 @@
 
 <p align="center">
   <a href="https://github.com/MementoMoriX29/cletaeats"><img src="assets/card-cletaeats.svg" width="49%" alt="CletaEats — food delivery platform"></a>
-  <a href="https://github.com/MementoMoriX29/vision-rover-challenge"><img src="assets/card-vision-rover.svg" width="49%" alt="Vision Rover Challenge — Universidad CENFOTEC"></a>
+  <a href="https://github.com/MementoMoriX29/vision-rover-challenge"><img src="assets/card-vision-rover.svg" width="49%" alt="Vision Rover Challenge — two autonomous ESP32 rovers"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MementoMoriX29/red-empresarial-packet-tracer"><img src="assets/card-red-empresarial.svg" width="49%" alt="Enterprise network — OSPF, EIGRP, RIP, VLANs, NAT and ACLs in Cisco Packet Tracer"></a>
+</p>
+
+<p align="center">
+  <a href="https://cletaeats.duckdns.org"><b>CletaEats live demo</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/MementoMoriX29/cletaeats/releases/latest"><b>Android app</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/MementoMoriX29/cletaeats/blob/main/docs/paper/cletaeats_paper.pdf"><b>Paper</b></a>
 </p>
 
 <img src="assets/title-stack.svg" width="100%" alt="Tech stack">
