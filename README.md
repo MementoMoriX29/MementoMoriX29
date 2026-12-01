@@ -39,11 +39,6 @@
 <img src="assets/title-activity.svg" width="100%" alt="GitHub activity">
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MementoMoriX29&show_icons=true&count_private=true&bg_color=0d1117&border_color=1d3a2f&border_radius=14&title_color=2BB58A&icon_color=F4B400&text_color=c9d1d9" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MementoMoriX29&layout=compact&langs_count=8&bg_color=0d1117&border_color=1d3a2f&border_radius=14&title_color=2BB58A&text_color=c9d1d9" alt="Most used languages">
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=MementoMoriX29&background=0d1117&border=1d3a2f&border_radius=14&ring=2BB58A&fire=F4B400&currStreakLabel=2BB58A&sideLabels=c9d1d9&dates=6E857A&currStreakNum=F2F5F3&sideNums=F2F5F3" alt="GitHub streak">
 </p>
 
