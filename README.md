@@ -43,7 +43,9 @@
 <img src="assets/title-certs.svg" width="100%" alt="Certifications">
 
 <p align="center">
-  <a href="assets/certificates/scrum-fundamentals-certified.pdf"><img src="assets/certs-v3.svg" width="100%" alt="Scrum Fundamentals Certified (SFC), SCRUMstudy, April 2026 (opens the certificate PDF); Google Cloud Computing Foundations and Microsoft Azure Fundamentals (AZ-900), in progress"></a>
+  <a href="assets/certificates/scrum-fundamentals-certified.pdf"><img src="assets/cert-scrum.svg" width="100%" alt="Scrum Fundamentals Certified (SFC), SCRUMstudy, April 2026 (opens the certificate PDF)"></a>
+  <a href="https://www.skills.google/paths/36"><img src="assets/cert-googlecloud.svg" width="100%" alt="Google Cloud Computing Foundations, in progress"></a>
+  <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"><img src="assets/cert-azure.svg" width="100%" alt="Microsoft Azure Fundamentals (AZ-900), in progress"></a>
 </p>
 
 <img src="assets/title-activity.svg" width="100%" alt="GitHub activity">
