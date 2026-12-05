@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Jónatan Arauz Jarquín — Systems Engineering student, full-stack and Android developer">
+  <img src="assets/header-v2.svg" width="100%" alt="Jónatan Arauz Jarquín — Information Systems Engineering student, full-stack and Android developer">
 </p>
 
 <p align="center">
