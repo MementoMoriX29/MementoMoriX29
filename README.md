@@ -11,7 +11,8 @@
 
 <img align="right" src="assets/sloth-hang.gif" width="150" alt="Sloth hanging from a branch">
 
-- Final-year **Systems Engineering** student at Universidad Nacional (UNA), also studying **Computers and Networks** at Universidad de Costa Rica (UCR).
+- Final-year **Information Systems Engineering** student at Universidad Nacional (UNA): only the professional practice and one elective left. Also studying **Computers and Networks** at Universidad de Costa Rica (UCR).
+- **Associate degree (Diplomado) in Application Programming** from UNA.
 - I build apps end to end: web, API, database and Android.
 - Currently learning **Google Cloud** (Google Cloud Career Launchpad scholarship) and **Azure**.
 - Looking for a **professional practice internship** starting February 2027.
