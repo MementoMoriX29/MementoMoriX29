@@ -43,11 +43,7 @@
 <img src="assets/title-certs.svg" width="100%" alt="Certifications">
 
 <p align="center">
-  <img src="assets/certs-v2.svg" width="100%" alt="Scrum Fundamentals Certified (SFC), SCRUMstudy, April 2026; Google Cloud Computing Foundations and Microsoft Azure Fundamentals (AZ-900), in progress">
-</p>
-
-<p align="center">
-  <a href="assets/certificates/scrum-fundamentals-certified.pdf"><b>Scrum Fundamentals Certified — certificate (PDF)</b></a> &nbsp;·&nbsp; Credential ID 1157079
+  <a href="assets/certificates/scrum-fundamentals-certified.pdf"><img src="assets/certs-v3.svg" width="100%" alt="Scrum Fundamentals Certified (SFC), SCRUMstudy, April 2026 (opens the certificate PDF); Google Cloud Computing Foundations and Microsoft Azure Fundamentals (AZ-900), in progress"></a>
 </p>
 
 <img src="assets/title-activity.svg" width="100%" alt="GitHub activity">
