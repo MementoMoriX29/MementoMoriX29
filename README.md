@@ -14,7 +14,7 @@
 - Final-year **Information Systems Engineering** student at Universidad Nacional (UNA): only the professional practice and one elective left. Also studying **Computers and Networks** at Universidad de Costa Rica (UCR).
 - **Associate degree (Diplomado) in Application Programming** from UNA.
 - I build apps end to end: web, API, database and Android.
-- Currently learning **Google Cloud** (Google Cloud Career Launchpad scholarship) and **Azure**.
+- Currently learning **Google Cloud** (Google Cloud Career Launchpad scholarship).
 - Looking for a **professional practice internship** starting February 2027.
 - Atenas, Alajuela, Costa Rica · Spanish (native) · English
 
@@ -22,11 +22,12 @@
 
 <p align="center">
   <a href="https://github.com/MementoMoriX29/cletaeats"><img src="assets/card-cletaeats-v2.svg" width="49%" alt="CletaEats — food delivery platform"></a>
-  <a href="https://github.com/MementoMoriX29/vision-rover-challenge"><img src="assets/card-vision-rover-v2.svg" width="49%" alt="Vision Rover Challenge — two autonomous ESP32 rovers"></a>
+  <a href="https://github.com/MementoMoriX29/db-monitoring-tool"><img src="assets/card-db-monitor.svg" width="49%" alt="DB Monitor — monitoring dashboard for SQL Server and Oracle"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MementoMoriX29/red-empresarial-packet-tracer"><img src="assets/card-red-empresarial.svg" width="49%" alt="Enterprise network — OSPF, EIGRP, RIP, VLANs, NAT and ACLs in Cisco Packet Tracer"></a>
+  <a href="https://github.com/MementoMoriX29/vision-rover-challenge"><img src="assets/card-vision-rover-v3.svg" width="49%" alt="Vision Rover Challenge — two autonomous ESP32 rovers"></a>
+  <a href="https://github.com/MementoMoriX29/red-empresarial-packet-tracer"><img src="assets/card-red-empresarial-v2.svg" width="49%" alt="Enterprise network — OSPF, EIGRP, RIP, VLANs, NAT and ACLs in Cisco Packet Tracer"></a>
 </p>
 
 <p align="center">
@@ -46,7 +47,6 @@
 <p align="center">
   <a href="assets/certificates/scrum-fundamentals-certified.pdf"><img src="assets/cert-scrum.svg" width="100%" alt="Scrum Fundamentals Certified (SFC), SCRUMstudy, April 2026 (opens the certificate PDF)"></a>
   <a href="https://www.skills.google/paths/36"><img src="assets/cert-googlecloud.svg" width="100%" alt="Google Cloud Computing Foundations, in progress"></a>
-  <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"><img src="assets/cert-azure.svg" width="100%" alt="Microsoft Azure Fundamentals (AZ-900), in progress"></a>
 </p>
 
 <img src="assets/title-activity.svg" width="100%" alt="GitHub activity">
